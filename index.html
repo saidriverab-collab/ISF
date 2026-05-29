@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+            <li><a href="Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+            <li><a href="Nosotros/nosotros.html">Nosotros</a></li>
+            <li><a href="Contacto/contacto.html">Contacto</a></li>
+            <li><a href="PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        </ul>
+    </nav>
+</header>
+
+   <!-- HERO -->
+<section class="hero" id="inicio">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+            <h2>
+                Formando el Futuro con Educación y Valores
+            </h2>
+            <div class="hero-buttons">
+                <a href="PrimerIngreso/PrimerIngreso.html" class="btn-primary">
+                    Primer Ingreso
+                </a>
+
+                <a href="PlataformaVirtual/PlataformaVirtual.html" class="btn-secondary">
+                    Iniciar Sesión
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INFORMACIÓN RÁPIDA -->
+<section class="quick-info">
+
+    <div class="info-box">
+        <h3>+40</h3>
+        <p>Años formando estudiantes</p>
+    </div>
+
+    <div class="info-box">
+        <h3>7mo - 12vo</h3>
+        <p>Educación Básica y Media</p>
+    </div>
+
+    <div class="info-box">
+        <h3>3</h3>
+        <p>Bachilleratos Disponibles</p>
+    </div>
+
+    <div class="info-box">
+        <h3>Excelencia</h3>
+        <p>Académica y Formación Integral</p>
+    </div>
+
+</section>
+    
+
+    <!-- ARTÍCULOS -->
+    <section class="articles" id="articulos">
+        <h2 class="section-title">Destacado</h2>
+        <div class="articles-container">
+
+            <!-- CARD 1 -->
+            <div class="card">
+                <img src="img/foto1.png" alt="Artículo">
+                <div class="card-content">
+                    <h3>Información sobre el proceso de matrícula</h3>
+                    <p></p>
+                    <a href="Informacion/ProcesoMatricula.html" class="read-btn">Leer más</a>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card">
+                <img src="img/foto2.png" alt="Artículo">
+
+                <div class="card-content">
+                    <h3>Instalaciones</h3>
+                    <p></p>
+                    <a href="Informacion/Instalaciones.html" class="read-btn">Leer más</a>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card">
+                <img src="img/foto3.png" alt="Artículo" controls>
+
+                <div class="card-content">
+                    <h3>Ofertas Académicas</h3>
+                    <p></p>
+                    <a href="Ofertas/OfertasAcademicas.html" class="read-btn">Leer más</a>
+                </div>
+            </div>
+
+        </div>
+  
+    </section>
+
+    
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+
+    <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="../img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+        <nav id="navbar">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+        <li><a href="../Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+        <li><a href="../Nosotros/nosotros.html">Nosotros</a></li>
+        <li><a href="../Contacto/contacto.html">Contacto</a></li>
+        <li><a href="../PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        
+    </ul>
+</nav>
+    </header>
+
+ 
+ 
+ <section class="contacto">
+
+    <div class="container">
+
+        <h2>Contacto</h2>
+        <p class="descripcion-contacto">
+            Estamos disponibles para responder tus dudas sobre matrículas,
+            ofertas académicas y procesos institucionales.
+        </p>
+
+        <div class="contacto-grid">
+
+            <!-- Información -->
+            <div class="info-contacto">
+
+                <h3>Información de Contacto</h3>
+
+                <div class="info-item">
+                    <h4>📍 Dirección</h4>
+                    <p>Barrio La Coyotera, La Union Olancho</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>📞 Teléfono</h4>
+                    <p>+504 9999-9999</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>✉️ Correo Electrónico</h4>
+                    <p>contacto@institutoisf.edu.hn</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>🕒 Horario de Atención</h4>
+                    <p>Lunes a Viernes</p>
+                    <p>8:00 AM - 4:00 PM</p>
+                </div>
+
+            </div>
+
+            <!-- Formulario -->
+            <div class="formulario-contacto">
+
+                <h3>Envíanos un Mensaje</h3>
+
+                <form>
+
+                    <input type="text" placeholder="Nombre completo" required>
+
+                    <input type="email" placeholder="Correo electrónico" required>
+
+                    <input type="tel" placeholder="Número de teléfono">
+
+                    <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                    <button type="submit">
+                        Enviar Mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+
+       <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

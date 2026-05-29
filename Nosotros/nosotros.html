@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="../img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+        <nav id="navbar">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+        <li><a href="../Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+        <li><a href="../Nosotros/nosotros.html">Nosotros</a></li>
+        <li><a href="../Contacto/contacto.html">Contacto</a></li>
+        <li><a href="../PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        
+    </ul>
+</nav>
+    </header>
+
+    <section class="nosotros">
+
+    <div class="container">
+
+        <h2>Nosotros</h2>
+        <p class="intro-nosotros">
+            Conoce más sobre nuestra institución, nuestra historia y el compromiso
+            con la formación académica de nuestros estudiantes.
+        </p>
+
+        <div class="nosotros-grid">
+
+            <!-- Historia -->
+            <div class="nosotros-card historia">
+                <h3>Nuestra Historia</h3>
+
+                <p>
+                    El <strong>Instituto Superación Franciscana (I.S.F.)</strong> 
+                    fue fundado el <strong>23 de abril de 1982</strong>, con el propósito 
+                    de brindar educación de calidad y formar estudiantes con principios, 
+                    valores y excelencia académica.
+                </p>
+
+                <p>
+                    Desde su fundación, nuestra institución ha trabajado para ofrecer
+                    una educación integral, preparando a jóvenes para enfrentar los
+                    retos académicos, profesionales y personales del futuro.
+                </p>
+            </div>
+
+            <!-- Misión -->
+            <div class="nosotros-card">
+                <h3>Misión</h3>
+
+                <p>
+                    Formar estudiantes con excelencia académica, valores humanos y
+                    principios éticos, fomentando el pensamiento crítico, la disciplina
+                    y el compromiso con la sociedad.
+                </p>
+            </div>
+
+            <!-- Visión -->
+            <div class="nosotros-card">
+                <h3>Visión</h3>
+
+                <p>
+                    Ser una institución educativa reconocida por la calidad de enseñanza,
+                    la innovación académica y la formación de líderes comprometidos con
+                    el desarrollo de la comunidad.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Valores -->
+        <div class="valores">
+
+            <h3>Nuestros Valores</h3>
+
+            <div class="valores-grid">
+
+                <div class="valor-card">Respeto</div>
+                <div class="valor-card">Responsabilidad</div>
+                <div class="valor-card">Disciplina</div>
+                <div class="valor-card">Solidaridad</div>
+                <div class="valor-card">Honestidad</div>
+                <div class="valor-card">Compromiso</div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+       <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

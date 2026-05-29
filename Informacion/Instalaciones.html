@@ -1,0 +1,160 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="../img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+        <nav id="navbar">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+        <li><a href="../Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+        <li><a href="../Nosotros/nosotros.html">Nosotros</a></li>
+        <li><a href="../Contacto/contacto.html">Contacto</a></li>
+        <li><a href="../PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        
+    </ul>
+</nav>
+    </header>
+
+
+
+    <section class="instalaciones">
+
+    <div class="container">
+
+        <h2>Instalaciones</h2>
+
+        <p class="intro-instalaciones">
+            Nuestro centro educativo cuenta con espacios adecuados para el aprendizaje,
+            el desarrollo académico y la formación integral de nuestros estudiantes.
+        </p>
+
+        <div class="instalaciones-grid">
+
+            <!-- Aula -->
+            <div class="instalacion-card">
+                <img src="foto1.png" alt="Aulas de clases">
+
+                <div class="contenido">
+                    <h3>Aulas de Clases</h3>
+
+                    <p>
+                        Contamos con aulas amplias, cómodas y adecuadas para
+                        brindar un ambiente óptimo de aprendizaje.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Laboratorio -->
+            <div class="instalacion-card">
+                <img src="foto2.png" alt="Laboratorio de informática">
+
+                <div class="contenido">
+                    <h3>Laboratorio de Informática</h3>
+
+                    <p>
+                        Espacios equipados con computadoras para fortalecer
+                        el aprendizaje tecnológico de nuestros estudiantes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Biblioteca -->
+            <div class="instalacion-card">
+                <img src="foto3.png" alt="Biblioteca">
+
+                <div class="contenido">
+                    <h3>Biblioteca</h3>
+
+                    <p>
+                        Área de lectura y consulta para apoyar el aprendizaje
+                        e investigación académica.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Cancha -->
+            <div class="instalacion-card">
+                <img src="foto4.png" alt="Área deportiva">
+
+                <div class="contenido">
+                    <h3>Áreas Deportivas</h3>
+
+                    <p>
+                        Espacios destinados a actividades recreativas y
+                        deportivas para el desarrollo físico del estudiante.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Área Verde -->
+            <div class="instalacion-card">
+                <img src="foto5.png" alt="Áreas verdes">
+
+                <div class="contenido">
+                    <h3>Áreas Verdes</h3>
+
+                    <p>
+                        Ambientes agradables que promueven la convivencia
+                        y el bienestar estudiantil.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Eventos -->
+            <div class="instalacion-card">
+                <img src="foto6.png" alt="Salón de eventos">
+
+                <div class="contenido">
+                    <h3>Espacios para Eventos</h3>
+
+                    <p>
+                        Áreas destinadas para reuniones, actos cívicos,
+                        presentaciones y actividades institucionales.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+ 
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+       <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
+ 

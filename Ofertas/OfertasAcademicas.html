@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="../img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+        <nav id="navbar">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+        <li><a href="../Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+        <li><a href="../Nosotros/nosotros.html">Nosotros</a></li>
+        <li><a href="../Contacto/contacto.html">Contacto</a></li>
+        <li><a href="../PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        
+    </ul>
+</nav>
+    </header>
+
+
+    <section class="ofertas-academicas">
+
+    <div class="container">
+
+        <h2>Ofertas Académicas</h2>
+        <p class="descripcion">
+            Formamos estudiantes con excelencia académica desde educación básica hasta educación media, 
+            brindando una formación integral y especializada.
+        </p>
+
+        <!-- Niveles Educativos -->
+        <div class="niveles">
+
+            <div class="nivel-card">
+                <h3>Educación Básica</h3>
+                <p><strong>Grados:</strong> 7mo, 8vo y 9no</p>
+                <p>
+                    Se fortalece el aprendizaje fundamental en ciencias, matemáticas, lenguaje,
+                    tecnología y valores cívicos.
+                </p>
+            </div>
+
+            <div class="nivel-card">
+                <h3>Educación Media</h3>
+                <p><strong>Grados:</strong> 10mo, 11vo y 12vo</p>
+                <p>
+                    A partir de 11vo grado el estudiante puede elegir una carrera técnica
+                    o de formación especializada.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Carreras -->
+        <h3 class="subtitulo">Carreras Disponibles</h3>
+
+        <div class="carreras">
+
+            <div class="carrera-card">
+                <h4>Bachillerato en Humanidades</h4>
+                <span>Duración: 5 años</span>
+
+                <p>
+                    Ideal para estudiantes interesados en ciencias sociales,
+                    lenguaje, historia y formación humanística.
+                </p>
+
+                <ul>
+                    <li>Psicología</li>
+                    <li>Filosofía</li>
+                    <li>Comunicación y Literatura</li>
+                    <li>Historia Universal</li>
+                    <li>Redacción Profesional</li>
+                </ul>
+
+                <small>
+                    El estudiante se gradúa en 11vo grado.
+                </small>
+            </div>
+
+            <div class="carrera-card">
+                <h4>Bachillerato en Informática</h4>
+                <span>Duración: 6 años</span>
+
+                <p>
+                    Enfocado en el área tecnológica, computación y desarrollo digital.
+                </p>
+
+                <ul>
+                    <li>Programación Básica</li>
+                    <li>Diseño Web</li>
+                    <li>Base de Datos</li>
+                    <li>Redes Informáticas</li>
+                    <li>Mantenimiento de Computadoras</li>
+                </ul>
+
+                <small>
+                    El estudiante se gradúa en 12vo grado.
+                </small>
+            </div>
+
+            <div class="carrera-card">
+                <h4>Bachillerato en Finanzas</h4>
+                <span>Duración: 6 años</span>
+
+                <p>
+                    Formación en administración, contabilidad y gestión financiera.
+                </p>
+
+                <ul>
+                    <li>Contabilidad Básica</li>
+                    <li>Administración</li>
+                    <li>Economía</li>
+                    <li>Matemática Financiera</li>
+                    <li>Gestión Empresarial</li>
+                </ul>
+
+                <small>
+                    El estudiante se gradúa en 12vo grado.
+                </small>
+            </div>
+
+        </div>
+
+        <!-- Clases -->
+        <h3 class="subtitulo">Asignaturas por Nivel</h3>
+
+        <div class="materias-container">
+
+            <div class="materias-card">
+                <h4>7mo a 9no Grado</h4>
+
+                <ul>
+                    <li>Español</li>
+                    <li>Matemáticas</li>
+                    <li>Ciencias Naturales</li>
+                    <li>Estudios Sociales</li>
+                    <li>Inglés</li>
+                    <li>Cívica</li>
+                    <li>Tecnología</li>
+                    <li>Artística</li>
+                    <li>Educación Física</li>
+                </ul>
+            </div>
+
+            <div class="materias-card">
+                <h4>10mo a 12vo Grado</h4>
+
+                <ul>
+                    <li>Español</li>
+                    <li>Matemáticas</li>
+                    <li>Física</li>
+                    <li>Química</li>
+                    <li>Biología</li>
+                    <li>Inglés</li>
+                    <li>Sociología</li>
+                    <li>Computación</li>
+                    <li>Ética Profesional</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+       <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

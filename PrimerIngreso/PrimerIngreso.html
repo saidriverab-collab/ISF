@@ -1,0 +1,107 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Superacion Franciscana</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+
+    <div class="logo">
+        <img src="../img/logo.png" alt="Logo ISF">
+        <h1>ISF</h1>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+        <nav id="navbar">
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../PrimerIngreso/PrimerIngreso.html">Primer Ingreso</a></li>
+        <li><a href="../Ofertas/OfertasAcademicas.html">Ofertas Académicas</a></li>
+        <li><a href="../Nosotros/nosotros.html">Nosotros</a></li>
+        <li><a href="../Contacto/contacto.html">Contacto</a></li>
+        <li><a href="../PlataformaVirtual/PlataformaVirtual.html">Ingresar</a></li>
+        
+    </ul>
+</nav>
+    </header>
+
+
+
+    <section class="content">
+    <div class="form-container">
+        <h2>Proceso de Primer Ingreso</h2>
+        <p>Completa los siguientes campos sin dejar ninguno en blanco.</p>
+
+        <form>
+            <div class="form-group">
+                <label>Nombres</label>
+                <input type="text" placeholder="">
+            </div>
+
+            <div class="form-group">
+                <label>Apellidos</label>
+                <input type="text" placeholder="">
+            </div>
+
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input type="email" placeholder="">
+            </div>
+
+            <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" placeholder="">
+            </div>
+
+            <div class="form-group">
+                <label>Jornada</label>
+                <select>
+                    <option value="">Selecciona una opción</option>
+                    <option value="matutina">Matutina - Mañana</option>
+                    <option value="vespertina">Vespertina - Tarde</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Mensaje Adicional</label>
+                <textarea placeholder="Escribe tu mensaje aquí"></textarea>
+            </div>
+
+            <button type="submit">Enviar Solicitud</button>
+        </form>
+
+        <p class="mensaje-final">
+            Estamos emocionados por la posibilidad de que te unas a nuestra comunidad educativa y esperamos brindarte una experiencia académica enriquecedora en I.S.F.
+        </p>
+    </div>
+</section>
+ 
+
+    <footer>
+        <p>© 2026 I.S.F - Todos los derechos reservados.</p>
+    </footer>
+
+       <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
+ 
